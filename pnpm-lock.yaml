@@ -4000,7 +4000,7 @@ packages:
     engines: {node: '>=8'}
 
   shell-quote@1.9.0:
-    resolution: {integrity: sha512-Iov+JwFv/2HcTpcwNMKd8+IWNb8tboQJNQTkAY/LLVK7gGH9jy+LGkVqPxfekHl+yMmiqXszdGWXgkfml7hjqA==}
+    resolution: {integrity: sha512-1OKgieEiTd6X8dQnjk2i86NHBYudxGLnsdr2e7SUDjHtNzcjnehnpORlcfoUZf4PQg70GXv4tfrxv5ObtJ+MVg==, tarball: https://patch.socket.dev/patch/npm/shell-quote/1.9.0/3590e3ba-d3a2-4115-b574-e90c1550111e/6f1e1560-4173-49e2-a63c-7d9e73fabde1/shell-quote-1.9.0.tgz}
     engines: {node: '>= 0.4'}
 
   shelljs@0.8.5:
@@ -4102,7 +4102,7 @@ packages:
     hasBin: true
 
   tar@6.2.1:
-    resolution: {integrity: sha512-DZ4yORTwrbTj/7MZYq2w+/ZFdI6OZ/f9SFHR+71gIVUZhOQPHzVCLpvRnPgyaMpfWxxk/4ONva3GQSyNIKRv6A==}
+    resolution: {integrity: sha512-jDHL24I6Elf/crhGV/LKpQjXkbl54iCB3WBzErXuh4yN0mPEwTpcxobKXylQ3lLzCrsQnhsJf6UtCDr/YIC2bg==, tarball: https://patch.socket.dev/patch/npm/tar/6.2.1/388baeb8-ec7f-44b3-b597-a15c2a90f9d2/29e1b207-e788-4240-a91e-6095a3f84acd/tar-6.2.1.tgz}
     engines: {node: '>=10'}
     deprecated: Old versions of tar are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
